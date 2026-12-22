@@ -4,7 +4,9 @@
 
 ## วิธีใช้
 
-ดาวน์โหลด `index.html` แล้วเปิดด้วย Chrome หรือ Edge จากนั้นลากรูปมาวาง
+เปิดใช้ได้ที่ https://terryperfect12-pixel.github.io/product-image-resizer/
+
+หรือดาวน์โหลด `index.html` แล้วเปิดด้วย Chrome หรือ Edge จากนั้นลากรูปมาวาง
 
 ## ทำอะไรได้
 
